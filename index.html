@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volkan Store – Modern E-Ticaret</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ── Header ───────────────────────────────── -->
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="/">Volkan<span>Store</span></a>
+
+      <button class="cart-btn" onclick="openCart()">
+        🛒 Sepetim
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── Hero ─────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-tag">✦ Yeni Sezon</div>
+    <h1>Seçkin Ürünler,<br><em>Eşsiz Fiyatlar</em></h1>
+    <p>Özenle seçilmiş koleksiyonumuzu keşfet ve beğendiklerini anında sepetine ekle.</p>
+  </section>
+
+  <!-- ── Ürünler ───────────────────────────────── -->
+  <section class="products-section">
+    <div class="section-header">
+      <h2 class="section-title">Tüm Ürünler</h2>
+      <span class="product-count" id="productCount">Yükleniyor…</span>
+    </div>
+
+    <!-- Yükleme göstergesi -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Ürünler yükleniyor…</p>
+    </div>
+
+    <!-- Ürün grid -->
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <!-- ── Sepet Overlay ─────────────────────────── -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- ── Sepet Sidebar ─────────────────────────── -->
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-head">
+      <h2 class="cart-title">🛒 Sepetim</h2>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+
+    <!-- Sepet ürün listesi (JS tarafından doldurulur) -->
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Sepetin boş görünüyor.</p>
+      </div>
+    </div>
+
+    <!-- Alt bilgi: toplam + ödeme -->
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Toplam</span>
+        <span class="cart-total-price" id="cartTotal">0,00 TL</span>
+      </div>
+      <button class="checkout-btn" onclick="checkout()">Ödemeye Geç →</button>
+    </div>
+  </aside>
+
+  <!-- ── Toast Bildirimi ───────────────────────── -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ── Footer ───────────────────────────────── -->
+  <footer>
+    <p>© 2025 VolkanStore · <a href="/admin">Admin Paneli</a></p>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Kablosuz Kulaklık",
+      "price": 1299.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80",
+      "category": "Elektronik"
+    },
+    {
+      "id": 2,
+      "name": "Mekanik Klavye",
+      "price": 849.90,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&q=80",
+      "category": "Elektronik"
+    },
+    {
+      "id": 3,
+      "name": "Ahşap Masa Lambası",
+      "price": 549.00,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&q=80",
+      "category": "Ev & Yaşam"
+    },
+    {
+      "id": 4,
+      "name": "Deri Sırt Çantası",
+      "price": 1750.00,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80",
+      "category": "Aksesuar"
+    },
+    {
+      "id": 5,
+      "name": "Akıllı Saat",
+      "price": 2399.00,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80",
+      "category": "Elektronik"
+    },
+    {
+      "id": 6,
+      "name": "Seramik Kahve Fincanı",
+      "price": 189.90,
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&q=80",
+      "category": "Mutfak"
+    }
+  ],
+  "nextId": 7
+}
